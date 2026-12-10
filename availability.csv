@@ -122,3 +122,4 @@ collected_at,weekday,hour,minute,nearest_walk_minutes,ebikes_within_3_min,ebikes
 2026-12-08T18:39:34-08:00,Tue,18,39,1.8,6,8,24,station,362,508
 2026-12-09T07:32:56-08:00,Wed,7,32,0.5,6,11,31,street,373,489
 2026-12-09T21:57:45-08:00,Wed,21,57,1.8,4,13,31,station,355,456
+2026-12-10T14:24:13-08:00,Thu,14,24,1.5,4,11,39,street,341,519
