@@ -200,3 +200,4 @@ collected_at,weekday,hour,minute,nearest_walk_minutes,ebikes_within_3_min,ebikes
 2027-01-01T07:44:24-08:00,Fri,7,44,0.7,3,11,39,street,325,543
 2027-01-01T13:51:05-08:00,Fri,13,51,0.8,4,14,41,street,294,556
 2027-01-01T18:31:09-08:00,Fri,18,31,0.5,3,14,48,street,291,563
+2027-01-02T01:37:30-08:00,Sat,1,37,0.5,4,13,47,street,305,535
